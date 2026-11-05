@@ -1,0 +1,489 @@
+/* Regras exclusivas da tela de login. O HTML não usa classes globais de página. */
+.login-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.92fr) minmax(440px, 1.08fr);
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--color-surface);
+}
+.form-wrap {
+    width: min(100%, 500px);;
+    transform: scale(1.30);
+    transform-origin: center center;
+}
+.brand-panel {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 48px clamp(32px, 6.15vw, 85px);
+  background: #38123d;
+  color: #fff;
+}
+
+.brand,
+.mobile-brand {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 11px;
+  color: inherit;
+  font-size: 20px;
+  font-weight: 750;
+  letter-spacing: -0.6px;
+  text-decoration: none;
+}
+
+.brand-logo {
+  width: 39px;
+  height: 39px;
+  flex: 0 0 auto;
+  border-radius: 11px;
+  object-fit: cover;
+}
+
+.brand-panel .brand-logo {
+  width: 56px;
+  height: 56px;
+}
+
+.brand-light {
+  color: #51145a;
+  font-weight: 500;
+}
+
+.brand-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 440px;
+  margin: 48px 0;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #e0c2e5;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.8px;
+}
+
+.eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c994d2;
+  box-shadow: 0 0 0 4px rgb(201 148 210 / 14%);
+}
+
+.brand-copy h1 {
+  margin: 22px 0 18px;
+  font-size: clamp(42px, 5vw, 66px);
+  font-weight: 720;
+  letter-spacing: -3px;
+  line-height: 1.08;
+}
+
+.brand-copy h1 span {
+  color: #d6b0dc;
+}
+
+.brand-copy p {
+  max-width: 340px;
+  margin: 0;
+  color: #e2d6e4;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.panel-note {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e2d6e4;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.note-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 15%);
+  border-radius: 12px;
+  color: #d6b0dc;
+  font-size: 16px;
+}
+
+
+.form-panel {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 100vh;
+  place-items: center;
+  padding: 72px 36px 92px;
+  background: var(--color-surface);
+}
+
+.form-wrap {
+  width: min(100%, 460px);;
+}
+
+.mobile-brand {
+  display: none;
+  margin-bottom: 52px;
+  color: var(--color-brand-strong);
+}
+
+.form-heading {
+  margin-bottom: 45px;
+}
+
+.form-eyebrow {
+  color: var(--color-brand);
+}
+
+.form-heading h2 {
+  margin: 13px 0 8px;
+  color: var(--color-text);
+  font-size: clamp(40px, 3vw, 35px);
+  font-weight: 720;
+  letter-spacing: -1.2px;
+  line-height: 1.2;
+}
+
+.form-heading p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 20px;
+}
+
+#login-form {
+  display: grid;
+  gap: 22px;
+}
+
+.field-group {
+  min-width: 0;
+}
+
+.field-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #443d47;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.label-row label {
+  margin-bottom: 8px;
+}
+
+.text-link {
+  color: var(--color-brand);
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.text-link:hover,
+.signup-note a:hover {
+  text-decoration: underline;
+}
+
+.input-wrap {
+  position: relative;
+  display: flex;
+   min-height: 60px;;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.input-wrap:focus-within {
+  border-color: #a66bad;
+  box-shadow: 0 0 0 3px rgb(112 36 119 / 9%);
+}
+
+.input-icon {
+  width: 45px;
+  flex: 0 0 auto;
+  color: #8b818e;
+  font-size: 15px;
+  text-align: center;
+}
+
+.lock-icon {
+  font-size: 13px;
+}
+
+.input-wrap input {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 0 12px 0 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.input-wrap input::placeholder {
+  color: #aaa3ad;
+  opacity: 1;
+}
+
+.input-wrap input:focus-visible {
+  outline: 0;
+}
+
+.input-wrap:has(input[aria-invalid="true"]) {
+  border-color: var(--color-danger);
+}
+
+.toggle-password {
+  flex: 0 0 auto;
+  margin-right: 12px;
+  padding: 5px 0 5px 8px;
+  border: 0;
+  background: transparent;
+  color: var(--color-brand);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+/* Link para criar uma conta empresarial */
+.signup-text {
+    margin-top: 1px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.signup-text a {
+    color: var(--purple);
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.signup-text a:hover {
+.signup-text a,
+.signup-text a:visited,
+.signup-text a:hover,
+.signup-text a:active {
+    color: #7b45d6 !important;
+    font-weight: 700;
+    text-decoration: none !important;
+}
+}
+.field-error {
+  display: block;
+  min-height: 0;
+  margin-top: 5px;
+  color: var(--color-danger);
+  font-size: 11px;
+}
+
+.field-error:not(:empty) {
+  min-height: 16px;
+}
+
+.submit-button {
+  display: flex;
+  width: 100%;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 2px;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--color-brand);
+  box-shadow: 0 7px 16px rgb(100 38 109 / 17%);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.submit-button:hover {
+  background: var(--color-brand-strong);
+}
+
+.submit-button:active {
+  transform: translateY(1px);
+}
+
+.submit-button span {
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.status-message {
+  min-height: 0;
+  margin: -10px 0 0;
+  color: var(--color-success);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.status-message:not(:empty) {
+  min-height: 18px;
+}
+
+.signup-note {
+  margin: 28px 0 0;
+  color: var(--color-muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.signup-note a {
+  margin-left: 3px;
+  color: var(--color-brand);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.security-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 36px;
+  color: #8b838e;
+  font-size: 11px;
+}
+
+.security-note span {
+  color: var(--color-brand);
+  font-size: 15px;
+}
+
+.page-footer {
+  position: absolute;
+  right: 36px;
+  bottom: 27px;
+  left: 36px;
+  color: #938b96;
+  font-size: 10px;
+  text-align: center;
+}
+
+.page-footer span {
+  padding: 0 5px;
+  color: #b8aebc;
+}
+
+@media (max-width: 760px) {
+  .login-layout {
+    display: block;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .brand-panel {
+    display: none;
+  }
+
+  .form-panel {
+    min-height: 100vh;
+    padding: 36px 24px 76px;
+  }
+
+  .form-wrap {
+    width: min(100%, 440px);
+  }
+
+  .mobile-brand {
+    display: inline-flex;
+    margin-bottom: 44px;
+  }
+
+  .page-footer {
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+  }
+}
+
+@media (max-width: 390px) {
+  .form-panel {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .mobile-brand {
+    margin-bottom: 36px;
+  }
+
+  .form-heading h2 {
+    font-size: 29px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+body {
+    background-color: #fee440;
+}
+svg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+body {
+    zoom: 1.0.9;
+}
+.links {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+a {
+    text-decoration: none;
+    color: black;
+    margin-left: 1em;
+}
+a:hover {
+    text-decoration: underline;
+}
+a img.icon {
+    display: inline-block;
+    height: 1em;
+    margin: 0 0 -0.1em 0.3em;
+}

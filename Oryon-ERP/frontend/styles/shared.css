@@ -1,0 +1,64 @@
+/* Base compartilhada. Mantenha aqui somente regras que possam servir a qualquer página. */
+:root {
+  color-scheme: light;
+  --color-brand: #64266d;
+  --color-brand-strong: #4b1b53;
+  --color-brand-soft: #f3eaf4;
+  --color-page: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-text: #29252d;
+  --color-muted: #77717c;
+  --color-border: #e7e2e9;
+  --color-danger: #b42335;
+  --color-success: #34734a;
+  --font-sans: Inter, "Segoe UI", Arial, sans-serif;
+  --radius-control: 10px;
+  --shadow-card: 0 24px 70px rgb(44 24 50 / 9%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--color-page);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid rgb(100 38 109 / 35%);
+  outline-offset: 3px;
+}
