@@ -62,7 +62,7 @@
 
             <!-- LOGO (Estilo inline para garantir que vai funcionar) -->
 <!-- Logo Inline - Exatamente como a referência -->
-<a href="#inicio" aria-label="Oryon ERP, início" style="display: flex; align-items: center; gap: 12px; text-decoration: none; position: relative; z-index: 9999; padding: 0; margin-left: 150;">
+<a href="#inicio" aria-label="Oryon ERP, início" style="display: flex; align-items: center; gap: 12px; text-decoration: none; position: relative; z-index: 9999; padding: 0px; margin-left: 50px;">
     
     <!-- Imagem: Aplicando width/height 56px e o resto da classe .brand-logo -->
     <img src="../../assets/oryon-login-logo.jpeg" alt="Logo Oryon" style="width: 56px !important; height: 56px !important; flex: 0 0 auto; border-radius: 11px; object-fit: cover; display: block; background-color: #fff;">
@@ -70,7 +70,7 @@
     <!-- Texto: Aplicando .brand-light no "ERP" -->
     <span style="color: #ffffff; font-size: 24px; font-weight: 700; font-family: inherit; white-space: nowrap;">
         Oryon 
-        <span class="brand-light" style="color: #51145a; font-weight: 500;">| ERP</span>
+        <span class="brand-light" style="color: #df8fff; font-weight: 500;">| ERP</span>
     </span>
 
 </a>      
@@ -78,7 +78,7 @@
             <div class="hero">
                 <div class="tag">SUA EMPRESA, EM BOAS MÃOS</div>
 
-                <h1>Vamos cuidar<br>do seu <span>negócio.</span></h1>
+                <h1>Vamos cuidar<br>do seu <span>negócio.</span></h1>   
 
                 <p>
                     Configure sua empresa e organize sua rotina em um só lugar.
@@ -98,17 +98,12 @@
 
             <div class="form">
 
-                <!-- Introdução do formulário -->
-                <div class="tag2">COMECE POR AQUI</div>
+
 
                 <h2>Cadastre sua empresa</h2>
 
-                <p class="subtitle">
-                    Preencha os dados para preparar seu ambiente no Oryon ERP.
-                </p>
-
                 <!-- Formulário de cadastro -->
-                <form id="cadastro">
+                <form id="cadastro" method="POST" action="../../../backend/pages/cadastro_empresa.php">
 
                     <!-- Dados da empresa -->
                     <div class="section">Dados da empresa</div>
@@ -126,11 +121,12 @@
                         </div>
 
                         <div>
-                            <label for="fantasia">Nome fantasia</label>
+                            <label for="fantasia">Nome da empresa *</label>
                             <input
                                 id="fantasia"
                                 name="fantasia"
                                 placeholder="Nome comercial"
+                                required
                             >
                         </div>
 
@@ -142,6 +138,7 @@
                                 required
                                 maxlength="18"
                                 placeholder="00.000.000/0000-00"
+                                required
                             >
                         </div>
 
@@ -163,64 +160,103 @@
                                 name="email"
                                 required
                                 placeholder="voce@empresa.com.br"
+                                required
                             >
                         </div>
 
                         <div>
-                            <label for="telefone">Telefone</label>
+                            <label for="telefone">Telefone*</label>
                             <input
                                 id="telefone"
                                 name="telefone"
                                 placeholder="(00) 00000-0000"
+                                required
                             >
                         </div>
 
                         <div>
-                            <label for="regime">Regime tributário</label>
+                            <label for="regime">Regime tributário *</label>
 
-                            <select id="regime" name="regime">
-                                <option value="">Selecione</option>
+                            <select id="regime" name="regime" required>
+                                <option value="" disabled selected hidden   >Selecione</option>
                                 <option value="MEI">MEI</option>
                                 <option value="Simples Nacional">Simples Nacional</option>
                                 <option value="Lucro Presumido">Lucro Presumido</option>
                                 <option value="Lucro Real">Lucro Real</option>
-                                <option value="Outro">Outro</option>
+                                <option value="Outro">Outro</option> 
                             </select>
                         </div>
 
                     </div>
 
                     <!-- Separador visual -->
-                    <hr>
+                  <!-- Separador visual -->
+<hr>
 
-                    <!-- Endereço da empresa -->
-                    <div class="section">Endereço</div>
+<div class="section">Endereço</div>
 
-                    <div class="fields">
+<!-- Endereço opcional expansível -->
+<details class="endereco-opcional">
 
-                        <div>
-                            <label for="cep">CEP</label>
-                            <input
-                                id="cep"
-                                name="cep"
-                                placeholder="00000-000"
-                            >
-                        </div>
+    <summary>
+        <span>Adicionar endereço</span>
+        <span class="opcional">Opcional</span>
+    </summary>
 
-                        <div>
-                            <label for="cidade">Cidade</label>
-                            <input
-                                id="cidade"
-                                name="cidade"
-                                placeholder="Sua cidade"
-                            >
-                        </div>
+    <div class="fields">
 
-                    </div>
+        <div>
+            <label for="cep">CEP</label>
+            <input
+                id="cep"
+                name="cep"
+                placeholder="00000-000"
+            >
+        </div>
 
+        <div>
+            <label for="cidade">Cidade</label>
+            <input
+                id="cidade"
+                name="cidade"
+                placeholder="Sua cidade"
+            >
+        </div>
+
+    </div>
+
+</details>
+       <hr>
+
+<div class="section">Dados do administrador</div>
+
+<div class="fields">
+    <div class="full">
+        <label for="admin_nome">Nome completo *</label>
+        <input type="text" id="admin_nome" name="admin_nome" required>
+    </div>
+
+    <div class="full">
+        <label for="admin_email">E-mail de acesso *</label>
+        <input type="email" id="admin_email" name="admin_email" required>
+    </div>
+
+    <div>
+        <label for="admin_senha">Senha *</label>
+        <input type="password" id="admin_senha" name="admin_senha"
+               minlength="8" required>
+    </div>
+
+    <div>
+        <label for="confirmar_senha">Confirmar senha *</label>
+        <input type="password" id="confirmar_senha"
+               name="confirmar_senha" minlength="8" required>
+    </div>
+</div>             
+                    
                     <!-- Botão para enviar o formulário -->
-                    <button type="submit">
-                        Criar empresa 
+                    <button type="submit" >
+                        Cadastrar empresa 
                     </button>
 
                     <!-- Mensagem exibida após o envio demonstrativo -->
@@ -244,16 +280,21 @@
 
     <!-- Código JavaScript para exibir a mensagem demonstrativa -->
     <script>
-        // Localiza o formulário e identifica quando ele é enviado.
-        document.getElementById("cadastro").addEventListener("submit", function(event) {
+  
+document.getElementById("cadastro").addEventListener("submit", function(event) {
 
-            // Impede o recarregamento da página.
-            event.preventDefault();
+    const senha = document.getElementById("admin_senha").value;
+    const confirmarSenha = document.getElementById("confirmar_senha").value;
 
-            // Mostra a mensagem de demonstração.
-            document.getElementById("mensagem").style.display = "block";
+    if (senha !== confirmarSenha) {
+        event.preventDefault();
 
-        });
+        alert("As senhas não coincidem!");
+        return;
+    }
+
+});
+
     </script>
 
 </body>

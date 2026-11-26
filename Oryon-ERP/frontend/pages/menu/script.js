@@ -1,39 +1,51 @@
+
 const sidebarToggleBtns = document.querySelectorAll(".sidebar-toggle");
 const sidebar = document.querySelector(".sidebar");
 const searchForm = document.querySelector(".search-form");
 const themeToggleBtn = document.querySelector(".theme-toggle");
 const themeIcon = themeToggleBtn.querySelector(".theme-icon");
 const menuLinks = document.querySelectorAll(".menu-link");
-// Updates the theme icon based on current theme and sidebar state
+
+// Atualiza o ícone do tema de acordo com o tema atual e o estado da barra lateral
 const updateThemeIcon = () => {
+  console.log(themeIcon.textContent);
   const isDark = document.body.classList.contains("dark-theme");
-  themeIcon.textContent = sidebar.classList.contains("collapsed") ? (isDark ? "light_mode" : "dark_mode") : "dark_mode";
+
+  themeIcon.textContent = isDark ? "light_mode" : "dark_mode";
 };
-// Apply dark theme if saved or system prefers, then update icon
+
+// Aplica o tema escuro, caso esteja salvo ou seja a preferência do sistema, e atualiza o ícone
 const savedTheme = localStorage.getItem("theme");
 const systemPrefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+
 const shouldUseDarkTheme = savedTheme === "dark" || (!savedTheme && systemPrefersDark);
+
 document.body.classList.toggle("dark-theme", shouldUseDarkTheme);
 updateThemeIcon();
-// Toggle between themes on theme button click
+
+// Alterna entre os temas ao clicar no botão de tema
 themeToggleBtn.addEventListener("click", () => {
   const isDark = document.body.classList.toggle("dark-theme");
+
   localStorage.setItem("theme", isDark ? "dark" : "light");
   updateThemeIcon();
 });
-// Toggle sidebar collapsed state on buttons click
+
+// Recolhe ou expande a barra lateral ao clicar nos botões
 sidebarToggleBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
     sidebar.classList.toggle("collapsed");
     updateThemeIcon();
   });
 });
-// Expand the sidebar when the search form is clicked
+
+// Expande a barra lateral quando o campo de pesquisa é clicado
 searchForm.addEventListener("click", () => {
   if (sidebar.classList.contains("collapsed")) {
     sidebar.classList.remove("collapsed");
     searchForm.querySelector("input").focus();
   }
 });
-// Expand sidebar by default on large screens
+
+// Mantém a barra lateral expandida por padrão em telas grandes
 if (window.innerWidth > 768) sidebar.classList.remove("collapsed");

@@ -3,7 +3,7 @@
         ORYON ERP - CADASTRO DE EMPRESA
         ========================================= */
 
-        * {
+        *{
             box-sizing: border-box;
         }
 
@@ -11,25 +11,27 @@
 
         /* Estrutura principal */
 
-        .page {
-            display: grid;
-            grid-template-columns: 42% 58%;
-            min-height: 100vh;
-        }
-
+.page {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    height: 100vh;
+    overflow: hidden;
+}
         /* =========================================
         PAINEL LATERAL ROXO
         ========================================= */
 
         .left {
             position: relative;
-            display: flex;
             flex-direction: column;
             justify-content: space-between;
-            overflow: hidden;
           padding: 48px 9%; /* 48px é topo/baixo, 9% é a distância das laterais */
             color: #fff;
             background:#38123d;
+            display: grid;
+            height: 100vh;
+            overflow: hidden;
+
         }
 
         .logo {
@@ -93,11 +95,78 @@
         ÁREA DO FORMULÁRIO
         ========================================= */
  
-
+/* Painel branco */
+.right {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-width: 0;
+    height: 100vh;
+    min-height: 0;
+    padding: 55px 7%;
+    background: #f8f9fc;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}   
+/* Conteúdo do formulário */
+.form {
+    width: 100%;
+    max-width: 650px;
+    transform: scale(1);
+    transform-origin: center center;
+} 
         /* =========================================
         SEÇÕES DO FORMULÁRIO
         ========================================= */
-
+        .endereco-opcional {
+            margin: 20px 0;
+        }
+        
+        .endereco-opcional summary {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            list-style: none;
+            color: #38123d;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 10px 0;
+        }
+        
+        .endereco-opcional summary::-webkit-details-marker {
+            display: none;
+        }
+        
+        .endereco-opcional summary::after {
+            content: "";
+            width: 9px;
+            height: 9px;
+            border-right: 2px solid #38123d;
+            border-bottom: 2px solid #38123d;
+            transform: rotate(45deg);
+            margin-left: auto;
+            margin-right: 5px;
+            transition: transform 0.3s ease;
+        }
+        
+        .endereco-opcional[open] summary::after {
+            transform: rotate(225deg);
+        }
+        
+        .endereco-opcional .opcional {
+            font-size: 11px;
+            font-weight: 400;
+            color: #798EAE;
+            background: #ECECFD;
+            padding: 4px 8px;
+            border-radius: 20px;
+        }
+        
+        .endereco-opcional[open] .section {
+            margin-top: 10px;
+        }
         .section {
             margin: 25px 0 17px;
             color: #39334e;
@@ -149,7 +218,7 @@
 
         .fields input:focus,
         .fields select:focus {
-            border-color: #38123d;
+            border-color: #64266d;
             box-shadow: 0 0 0 3px rgba(128, 86, 213, 0.12);
         }
 
@@ -166,18 +235,19 @@
 
         form button {
             width: 100%;
-            min-height: 49px;
+            min-height: 52px;
             margin-top: 30px;
             padding: 12px 18px;
             border: none;
-            border-radius: 9px;
-            background: #38123d;
+            border-radius: 14px;
+            background: #64266d;
             color: #fff;
             font-family: inherit;
             font-size: 14px;
             font-weight: 800;
             cursor: pointer;
             transition: background 0.2s, transform 0.2s;
+            box-shadow: 0 5px 14px rgba(100, 38, 109, 0.20);
         }
 
         form button:hover {
@@ -216,56 +286,57 @@
         RESPONSIVIDADE
         ========================================= */
 
-        @media (max-width: 900px) {
-            .page {
-                grid-template-columns: 1fr;
-            }
+@media (max-width: 900px) {
+    .page {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
 
-            .left {
-                min-height: 320px;
-                padding: 35px 7%;
-            }
+    .left {
+        height: auto;
+        min-height: 320px;
+    }
 
-            .hero {
-                padding: 45px 0 25px;
-            }
+    .hero {
+        padding: 45px 0 25px;
+    }
 
-            .hero h1 {
-                font-size: 39px;
-            }
+    .hero h1 {
+        font-size: 39px;
+    }
 
-            .right {
-                padding: 45px 7%;
-            }
-        }
+    .right {
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        padding: 45px 7%;
+    }
+}
 
-        @media (max-width: 520px) {
-            .left {
-                min-height: 280px;
-                padding: 28px 24px;
-            }
+@media (max-width: 520px) {
+    .hero h1 {
+        font-size: 34px;
+    }
 
-            .hero h1 {
-                font-size: 34px;
-            }
+    .right {
+        padding: 35px 20px;
+    }
 
-            .right {
-                padding: 35px 20px;
-            }
+    .form h2 {
+        font-size: 25px;
+    }
 
-            .form h2 {
-                font-size: 25px;
-            }
+    .fields {
+        grid-template-columns: 1fr;
+    }
 
-            .fields {
-                grid-template-columns: 1fr;
-            }
-
-            .fields .full {
-                grid-column: auto;
-            }
-        }
-
+    .fields .full {
+        grid-column: auto;
+    }
+}
         /* =================================
         ANIMAÇÃO DE ENTRADA - ORYON ERP
         ================================= */
@@ -277,9 +348,8 @@
 
         /* Painel roxo */
         .left {
-            animation: oryonLeft 1s ease both;
+            animation: oryonSlideUp 1s ease both;
         }
-
         /* Conteúdo do painel roxo */
         .hero .tag {
             animation: oryonSlideUp 0.8s ease both 0.3s;
@@ -319,30 +389,19 @@
                 transform: translateX(0);
             }
         }
-
-        @keyframes oryonLeft {
-            from {
-                opacity: 0;
-                transform: translateX(-60px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        @keyframes oryonSlideUp {
-        from {
-            opacity: 0;
-            transform: translateY(60px) scale(1.15);
-        }
-
-        to {
-            opacity: 1;
-            transform: translateY(0) scale(1.15);
-        }
+@keyframes oryonSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
     }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
 
         /* Respeita quem prefere movimento reduzido */
         @media (prefers-reduced-motion: reduce) {
@@ -387,6 +446,8 @@
         }
         body {
             background-color: #550032;
+                margin: 0;
+            overflow-X: hidden;
         }
     .left svg {
         position: absolute;
@@ -456,3 +517,4 @@
             height: 1em;
             margin: 0 0 -0.1em 0.3em;
         }
+
