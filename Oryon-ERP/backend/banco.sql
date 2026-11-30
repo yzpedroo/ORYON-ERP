@@ -18,7 +18,8 @@ CREATE TABLE "EMPRESAS" (
     "telefone" VARCHAR(20) NOT NULL,
     "cep" VARCHAR(9),
     "cidade" VARCHAR(100),
-    "data_criacao" TIMESTAMP NOT NULL DEFAULT NOW()
+    "data_criacao" TIMESTAMP NOT NULL DEFAULT NOW(),
+    "regime_tributario" VARCHAR(40) NOT NULL,
 );
 
 --- 2. Adicionar relacionamento na tabela USUARIOS existente
