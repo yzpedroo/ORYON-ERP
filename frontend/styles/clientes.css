@@ -1,0 +1,296 @@
+
+    /* ==============================
+    CONFIGURAÇÕES GERAIS
+    ============================== */
+
+    .clientes {
+        --c-brand: #ffffff;
+        --c-brand-soft: #9969ec;
+        --c-surface: #7b45d6;
+        --c-background: #7b45d6;
+        --c-text: #ffffff;
+        --c-muted: #ffffff;
+        --c-border: #7b45d6;
+        --c-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+        width: 100%;
+        padding: 25px;
+        color: var(--c-text);
+    }
+
+    /* ==============================
+    CABEÇALHO
+    ============================== */
+
+    .clientes-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+    }
+
+    .clientes-header h1 {
+        margin: 5px 0;
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--c-text);
+    }
+
+    .clientes-header p {
+        margin: 0;
+        color: var(--c-muted);
+        font-size: 14px;
+    }
+
+    .clientes-etiqueta {
+        color: var(--c-brand-soft);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+    }
+
+    /* ==============================
+    PAINÉIS
+    ============================== */
+
+    .clientes-painel {
+        background: var(--c-surface);
+        border-radius: 12px;
+        padding: 25px;
+        margin-bottom: 25px;
+        box-shadow: var(--c-shadow);
+    }
+
+    .clientes-painel-titulo {
+        margin-bottom: 22px;
+    }
+
+    .clientes-painel-titulo h2 {
+        margin: 0 0 6px;
+        font-size: 19px;
+        color: var(--c-text);
+    }
+
+    .clientes-painel-titulo p {
+        margin: 0;
+        font-size: 13px;
+        color: var(--c-muted);
+    }
+
+    /* ==============================
+    FORMULÁRIO
+    ============================== */
+
+    .clientes-form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .clientes-campo {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .clientes-campo-completo {
+        grid-column: 1 / -1;
+    }
+
+    .clientes-campo label {
+        color: var(--c-text);
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .clientes-campo input {
+        width: 100%;
+        height: 42px;
+        padding: 0 12px;
+        border: 1px solid #e7e2e9;
+        border-radius: 7px;
+        background: #ffffff;
+        color: #29252d;
+        font-size: 13px;
+        outline: none;
+        box-sizing: border-box;
+    }
+
+    .clientes-campo input:focus {
+        border-color: var(--c-brand-soft);
+        box-shadow: 0 0 0 2px rgba(153, 105, 236, 0.15);
+    }
+
+    /* ==============================
+    BOTÕES
+    ============================== */
+
+    .clientes-form-acoes {
+        display: flex;
+        justify-content: flex-end;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .clientes-btn {
+        min-height: 40px;
+        padding: 0 20px;
+        border: none;
+        border-radius: 7px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.2s ease;
+    }
+
+    .clientes-btn-principal {
+        background: #ffffff;
+        color: #7b45d6;
+    }
+
+    .clientes-btn-principal:hover {
+        background: #eee7fa;
+    }
+
+    .clientes-btn-secundario {
+        background: rgba(255, 255, 255, 0.15);
+        color: #ffffff;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .clientes-btn-secundario:hover {
+        background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* ==============================
+    CAMPO DE PESQUISA
+    ============================== */
+
+    .clientes-busca {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        max-width: 420px;
+        height: 42px;
+        padding: 0 12px;
+        margin-bottom: 20px;
+        border: 1px solid #e7e2e9;
+        border-radius: 7px;
+        background: #ffffff;
+        box-sizing: border-box;
+    }
+
+    .clientes-busca span {
+        color: #7b45d6;
+        font-size: 20px;
+    }
+
+    .clientes-busca input {
+        width: 100%;
+        border: none;
+        outline: none;
+        background: transparent;
+        color: #29252d;
+        font-size: 13px;
+    }
+
+    /* ==============================
+    TABELA
+    ============================== */
+
+    .clientes-tabela-container {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .clientes-tabela {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 650px;
+    }
+
+    .clientes-tabela th,
+    .clientes-tabela td {
+        padding: 14px 12px;
+        text-align: left;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        font-size: 13px;
+        color: var(--c-text);
+    }
+
+    .clientes-tabela th {
+        font-weight: 700;
+        background: rgba(255, 255, 255, 0.08);
+    }
+
+    .clientes-vazio {
+        text-align: center !important;
+        padding: 30px !important;
+        color: rgba(255, 255, 255, 0.8) !important;
+    }
+
+    /* ==============================
+    AÇÕES DA TABELA
+    ============================== */
+
+    .clientes-acoes {
+        display: flex;
+        gap: 8px;
+    }
+
+    .clientes-acao {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 6px 9px;
+        border: none;
+        border-radius: 5px;
+        background: #ffffff;
+        color: #7b45d6;
+        font-size: 12px;
+        cursor: pointer;
+    }
+
+    .clientes-acao:hover {
+        background: #eee7fa;
+    }
+
+    .clientes-acao.excluir {
+        background: rgba(255, 255, 255, 0.15);
+        color: #ffffff;
+    }
+
+    /* ==============================
+    RESPONSIVIDADE
+    ============================== */
+
+    @media (max-width: 700px) {
+        .clientes {
+            padding: 15px;
+        }
+
+        .clientes-painel {
+            padding: 18px;
+        }
+
+        .clientes-form-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .clientes-campo-completo {
+            grid-column: auto;
+        }
+
+        .clientes-form-acoes {
+            flex-direction: column;
+        }
+
+        .clientes-btn {
+            width: 100%;
+        }
+
+        .clientes-busca {
+            max-width: 100%;
+        }
+    }

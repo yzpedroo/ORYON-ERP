@@ -1,0 +1,528 @@
+
+/* =========================================
+   ORYON ERP - PÁGINA SOBRE
+========================================= */
+
+.sobre-page {
+    --roxo: #64266D;
+    --roxo-claro: #C18BD0;
+    --preto: #241329;
+    --branco: #F8F3FA;
+    --cinza: #D0C1D5;
+    --linha: #54375D;
+
+    margin: 0;
+    background: var(--preto);
+    color: var(--branco);
+    font-family: 'Poppins', sans-serif;
+}
+
+.sobre-page * {
+    box-sizing: border-box;
+}
+
+.sobre-page a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.sobre-header {
+    min-height: 80px;
+    padding: 0 9%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #321B3B;
+    border-bottom: 1px solid var(--linha);
+}
+
+.sobre-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--branco);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.sobre-logo img {
+    width: 37px;
+    height: 37px;
+    object-fit: contain;
+}
+
+.sobre-logo small {
+    color: var(--roxo-claro);
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.sobre-nav {
+    display: flex;
+    gap: 32px;
+}
+
+.sobre-nav a,
+.sobre-login {
+    color: var(--cinza);
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.sobre-nav a:hover,
+.sobre-login:hover {
+    color: var(--roxo-claro);
+}
+
+.sobre-acoes {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.sobre-cadastro {
+    padding: 10px 18px;
+
+    border: 1px solid var(--roxo-claro);
+    border-radius: 5px;
+
+    color: var(--branco);
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+.sobre-cadastro:hover {
+    background: var(--roxo);
+    border-color: var(--roxo);
+}
+
+
+/* =========================================
+   APRESENTAÇÃO PRINCIPAL
+========================================= */
+
+.sobre-hero {
+    min-height: 550px;
+    padding: 90px 12%;
+
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 60px;
+
+    background: linear-gradient(
+        120deg,
+        #321B3B 0%,
+        #291530 65%,
+        #241329 100%
+    );
+}
+
+.sobre-hero-conteudo {
+    max-width: 650px;
+}
+
+.sobre-etiqueta {
+    display: inline-block;
+    margin-bottom: 22px;
+
+    color: var(--roxo-claro);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.sobre-hero h1 {
+    margin: 0;
+
+    color: var(--branco);
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: -2px;
+}
+
+.sobre-hero h1 span {
+    display: block;
+    color: var(--roxo-claro);
+}
+
+.sobre-hero-conteudo > p {
+    max-width: 450px;
+    margin: 25px 0 30px;
+
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.sobre-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--roxo-claro);
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: gap 0.2s;
+}
+
+.sobre-link:hover {
+    gap: 19px;
+}
+
+.sobre-link span {
+    font-size: 19px;
+}
+
+
+/* =========================================
+   LOGO EM DESTAQUE
+========================================= */
+
+.sobre-hero-destaque {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.sobre-destaque-imagem {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+
+    filter: drop-shadow(
+        0 0 30px rgba(193, 139, 208, 0.3)
+    );
+}
+
+.sobre-destaque-legenda {
+    color: var(--cinza);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+
+/* =========================================
+   SOBRE O PROJETO
+========================================= */
+
+.sobre-apresentacao {
+    padding: 100px 12%;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: start;
+    gap: 80px;
+
+    background: #291530;
+
+    border-top: 1px solid var(--linha);
+    border-bottom: 1px solid var(--linha);
+}
+
+.sobre-titulo h2 {
+    max-width: 400px;
+    margin: 0;
+
+    color: var(--branco);
+    font-size: 37px;
+    line-height: 1.3;
+    font-weight: 500;
+}
+
+.sobre-titulo h2 span {
+    display: block;
+    color: var(--roxo-claro);
+}
+
+.sobre-texto p {
+    margin: 0 0 20px;
+
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* =========================================
+   FUNCIONALIDADES
+========================================= */
+
+.sobre-funcionalidades {
+    padding: 100px 12%;
+    background: #241329;
+}
+
+.sobre-funcionalidades-titulo {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.sobre-funcionalidades-titulo h2 {
+    margin: 0;
+
+    color: var(--branco);
+    font-size: 37px;
+    line-height: 1.3;
+    font-weight: 500;
+}
+
+.sobre-funcionalidades-titulo h2 span {
+    color: var(--roxo-claro);
+}
+
+.sobre-funcionalidades-titulo p {
+    margin-top: 16px;
+
+    color: var(--cinza);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   LISTA DE FUNCIONALIDADES
+========================================= */
+
+.sobre-lista {
+    width: 100%;
+}
+
+.sobre-item {
+    min-height: 100px;
+
+    display: grid;
+    grid-template-columns: 55px 1fr 1.5fr 25px;
+    align-items: center;
+    gap: 20px;
+
+    border-bottom: 1px solid var(--linha);
+
+    transition: padding 0.2s;
+}
+
+.sobre-item:first-child {
+    border-top: 1px solid var(--linha);
+}
+
+.sobre-item:hover {
+    padding-left: 10px;
+}
+
+.sobre-numero {
+    color: var(--roxo-claro);
+    font-size: 12px;
+}
+
+.sobre-item h3 {
+    margin: 0;
+
+    color: var(--branco);
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.sobre-item p {
+    margin: 0;
+
+    color: var(--cinza);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.sobre-seta {
+    color: var(--roxo-claro);
+    font-size: 20px;
+    text-align: right;
+}
+
+
+/* =========================================
+   ENCERRAMENTO
+========================================= */
+
+.sobre-final {
+    padding: 90px 12%;
+
+    background: #321B3B;
+    border-top: 1px solid var(--linha);
+}
+
+.sobre-final h2 {
+    max-width: 700px;
+    margin: 0;
+
+    color: var(--branco);
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.3;
+    font-weight: 500;
+}
+
+.sobre-final h2 span {
+    display: block;
+    color: var(--roxo-claro);
+}
+
+.sobre-final p {
+    margin: 18px 0 25px;
+
+    color: var(--cinza);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.sobre-footer {
+    min-height: 90px;
+    padding: 25px 9%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: #1D1022;
+    border-top: 1px solid var(--linha);
+}
+
+.sobre-footer p,
+.sobre-footer > span {
+    color: var(--cinza);
+    font-size: 11px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .sobre-header {
+        padding: 15px 5%;
+    }
+
+    .sobre-hero,
+    .sobre-apresentacao,
+    .sobre-funcionalidades,
+    .sobre-final {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .sobre-apresentacao {
+        gap: 40px;
+    }
+
+    .sobre-item {
+        grid-template-columns: 40px 1fr 1.3fr 20px;
+        gap: 12px;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .sobre-header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .sobre-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        padding: 10px 0;
+    }
+
+    .sobre-acoes {
+        gap: 12px;
+    }
+
+    .sobre-hero {
+        grid-template-columns: 1fr;
+
+        padding-top: 65px;
+        padding-bottom: 65px;
+
+        gap: 50px;
+    }
+
+    .sobre-hero-destaque {
+        padding: 15px 0;
+    }
+
+    .sobre-destaque-imagem {
+        width: 130px;
+        height: 130px;
+    }
+
+    .sobre-apresentacao {
+        grid-template-columns: 1fr;
+
+        padding-top: 65px;
+        padding-bottom: 65px;
+
+        gap: 25px;
+    }
+
+    .sobre-funcionalidades {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .sobre-item {
+        grid-template-columns: 35px 1fr 20px;
+        gap: 10px;
+        padding: 18px 0;
+    }
+
+    .sobre-item p {
+        grid-column: 2;
+    }
+
+    .sobre-seta {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    .sobre-final {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .sobre-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .sobre-logo {
+        font-size: 16px;
+    }
+
+    .sobre-cadastro {
+        padding: 9px 12px;
+    }
+}

@@ -1,0 +1,376 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+.vendas {
+    --v-brand: #ffffff;
+    --v-brand-soft: #9969ec;
+    --v-surface: #7b45d6;
+    --v-background: #7b45d6;
+    --v-text: #ffffff;
+    --v-muted: #ffffff;
+    --v-border: #7b45d6;
+    --v-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+    width: 100%;
+    padding: 25px;
+    color: var(--v-text);
+}
+
+/* ==============================
+   CABEÇALHO
+============================== */
+
+.vendas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.vendas-header h1 {
+    margin: 5px 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--v-text);
+}
+
+.vendas-header p {
+    margin: 0;
+    color: var(--v-muted);
+    font-size: 14px;
+}
+
+.vendas-etiqueta {
+    color: var(--v-brand-soft);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* ==============================
+   PAINÉIS
+============================== */
+
+.vendas-painel {
+    background: var(--v-surface);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: var(--v-shadow);
+}
+
+.vendas-painel-titulo {
+    margin-bottom: 22px;
+}
+
+.vendas-painel-titulo h2 {
+    margin: 0 0 6px;
+    font-size: 19px;
+    color: var(--v-text);
+}
+
+.vendas-painel-titulo p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--v-muted);
+}
+
+/* ==============================
+   SUBTÍTULOS
+============================== */
+
+.vendas-subtitulo {
+    margin: 10px 0 18px;
+}
+
+.vendas-subtitulo h3 {
+    margin: 0;
+    font-size: 15px;
+    color: var(--v-text);
+}
+
+.vendas-subtitulo p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: var(--v-muted);
+}
+
+.vendas-subtitulo-produtos {
+    margin-top: 30px;
+}
+
+/* ==============================
+   FORMULÁRIO
+============================== */
+
+.vendas-form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.vendas-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vendas-campo label {
+    color: var(--v-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.vendas-campo input,
+.vendas-campo select {
+    width: 100%;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #e7e2e9;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #29252d;
+    font-size: 13px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.vendas-campo input:focus,
+.vendas-campo select:focus {
+    border-color: var(--v-brand-soft);
+    box-shadow: 0 0 0 2px rgba(153, 105, 236, 0.15);
+}
+
+/* ==============================
+   PRODUTOS DA VENDA
+============================== */
+
+.vendas-produtos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.vendas-produto-item {
+    padding: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.vendas-produto-numero {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--v-text);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* ==============================
+   BOTÕES
+============================== */
+
+.vendas-form-acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.vendas-btn {
+    min-height: 40px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.vendas-btn-principal {
+    background: #ffffff;
+    color: #7b45d6;
+}
+
+.vendas-btn-principal:hover {
+    background: #eee7fa;
+}
+
+.vendas-btn-secundario {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.vendas-btn-secundario:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+
+/* ==============================
+   LISTAGEM DE VENDAS
+============================== */
+
+.vendas-listagem {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.vendas-listagem-filtros {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.vendas-busca {
+    width: 280px;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #e7e2e9;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #29252d;
+    font-size: 13px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.vendas-busca:focus {
+    border-color: var(--v-brand-soft);
+    box-shadow: 0 0 0 2px rgba(153, 105, 236, 0.15);
+}
+
+.vendas-tabela-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 9px;
+}
+
+.vendas-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.vendas-tabela th,
+.vendas-tabela td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 13px;
+    color: var(--v-text);
+}
+
+.vendas-tabela th {
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.vendas-vazio {
+    text-align: center !important;
+    padding: 30px !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+
+/* ==============================
+   STATUS
+============================== */
+
+.vendas-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.vendas-status.concluida {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+.vendas-status.pendente {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+.vendas-status.cancelada {
+    background: rgba(0, 0, 0, 0.18);
+    color: #ffffff;
+}
+
+/* ==============================
+   AÇÕES DA TABELA
+============================== */
+
+.vendas-acoes {
+    display: flex;
+    gap: 8px;
+}
+
+.vendas-acao {
+    padding: 6px 9px;
+    border: none;
+    border-radius: 5px;
+    background: #ffffff;
+    color: #7b45d6;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.vendas-acao:hover {
+    background: #eee7fa;
+}
+
+.vendas-acao.excluir {
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 900px) {
+    .vendas-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .vendas {
+        padding: 15px;
+    }
+
+    .vendas-painel {
+        padding: 18px;
+    }
+
+    .vendas-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vendas-form-acoes {
+        flex-direction: column;
+    }
+
+    .vendas-btn {
+        width: 100%;
+    }
+
+    .vendas-listagem-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .vendas-busca {
+        width: 100%;
+    }
+}

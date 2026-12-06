@@ -1,0 +1,29 @@
+ORYON ERP — GUIA DOS ARQUIVOS
+
+Esta pasta contém a tela de login do Oryon ERP (HTML, CSS e JavaScript).
+Este guia descreve os arquivos de código, instruções e imagens usados pela página.
+
+ARQUIVOS PRINCIPAIS
+- index.html: estrutura da página, textos, campos, botão e referências aos estilos,
+  ao JavaScript e aos ícones do navegador. Contém comentários sobre cada seção.
+- styles.css: ponto de entrada que carrega a base compartilhada e o CSS do login.
+- login.css: cores, layout para computador e celular, campos e estados visuais exclusivos
+  do login; respeita a preferência do sistema por movimento reduzido.
+- app.js: valida e-mail e senha no navegador, mostra erros e permite exibir/ocultar
+  a senha. Ainda não autentica usuários nem envia os dados a um servidor.
+- favicon.ico: ícone do Oryon ERP em formato ICO para navegadores compatíveis.
+- LEIA-ME.txt: instruções rápidas para abrir e experimentar a tela.
+- ARQUIVOS.txt: este guia, com a descrição dos arquivos da pasta.
+
+PASTA assets
+- oryon-login-logo.jpeg: logo roxa sobre fundo branco exibida junto ao nome Oryon
+  na versão desktop e na versão móvel.
+- oryon-favicon-32.png: favicon PNG de 32 × 32 pixels.
+- oryon-favicon-48.png: favicon PNG de 48 × 48 pixels.
+- oryon-favicon-256.png: ícone PNG de 256 × 256 pixels, usado também como ícone
+  para dispositivos Apple.
+
+Para alterar variáveis ou estilos de base que possam ser reutilizados, edite
+../styles/shared.css. Para mudar o visual exclusivo do login, edite login.css.
+Para mudar os textos ou campos, edite index.html. Para mudar a validação ou o
+botão de mostrar senha, edite app.js.

@@ -1,0 +1,520 @@
+
+        /* =========================================
+        ORYON ERP - CADASTRO DE EMPRESA
+        ========================================= */
+
+        *{
+            box-sizing: border-box;
+        }
+
+
+
+        /* Estrutura principal */
+
+.page {
+    display: grid;
+    grid-template-columns: 42% 58%;
+    height: 100vh;
+    overflow: hidden;
+}
+        /* =========================================
+        PAINEL LATERAL ROXO
+        ========================================= */
+
+        .left {
+            position: relative;
+            flex-direction: column;
+            justify-content: space-between;
+          padding: 48px 9%; /* 48px é topo/baixo, 9% é a distância das laterais */
+            color: #fff;
+            background:#38123d;
+            display: grid;
+            height: 100vh;
+            overflow: hidden;
+
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 23px;
+            font-weight: 800;
+            letter-spacing: -0.8px;
+        }
+
+        .logo span {
+            color: #cfc1f3;
+            font-weight: 500;
+        }
+
+        .hero {
+            position: relative;
+            z-index: 1;
+            margin: auto 0;
+            padding: 65px 0;
+        }
+
+        .tag {
+            display: inline-block;
+            margin-bottom: 22px;
+            color: #d2c2fa;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            margin: 0 0 22px;
+            font-family: "Manrope", "DM Sans", Arial, sans-serif;
+            font-size: clamp(36px, 4vw, 54px);
+            line-height: 1.15;
+            letter-spacing: -1.8px;
+        }
+
+        .hero h1 span {
+            color: #bfa7ff;
+        }
+
+        .hero p {
+            max-width: 380px;
+            color: #d5cfe7;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .footer {
+            position: relative;
+            z-index: 1;
+            color: #d5cfe7;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* =========================================
+        ÁREA DO FORMULÁRIO
+        ========================================= */
+ 
+/* Painel branco */
+.right {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    min-width: 0;
+    height: 100vh;
+    min-height: 0;
+    padding: 55px 7%;
+    background: #f8f9fc;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}   
+/* Conteúdo do formulário */
+.form {
+    width: 100%;
+    max-width: 650px;
+    transform: scale(1);
+    transform-origin: center center;
+} 
+        /* =========================================
+        SEÇÕES DO FORMULÁRIO
+        ========================================= */
+        .endereco-opcional {
+            margin: 20px 0;
+        }
+        
+        .endereco-opcional summary {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            list-style: none;
+            color: #38123d;
+            font-weight: 600;
+            font-size: 14px;
+            padding: 10px 0;
+        }
+        
+        .endereco-opcional summary::-webkit-details-marker {
+            display: none;
+        }
+        
+        .endereco-opcional summary::after {
+            content: "";
+            width: 9px;
+            height: 9px;
+            border-right: 2px solid #38123d;
+            border-bottom: 2px solid #38123d;
+            transform: rotate(45deg);
+            margin-left: auto;
+            margin-right: 5px;
+            transition: transform 0.3s ease;
+        }
+        
+        .endereco-opcional[open] summary::after {
+            transform: rotate(225deg);
+        }
+        
+        .endereco-opcional .opcional {
+            font-size: 11px;
+            font-weight: 400;
+            color: #798EAE;
+            background: #ECECFD;
+            padding: 4px 8px;
+            border-radius: 20px;
+        }
+        
+        .endereco-opcional[open] .section {
+            margin-top: 10px;
+        }
+        .section {
+            margin: 25px 0 17px;
+            color: #39334e;
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .fields {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px 16px;
+        }
+
+        .fields > div {
+            min-width: 0;
+        }
+
+        .fields .full {
+            grid-column: 1 / -1;
+        }
+
+        .fields label {
+            display: block;
+            margin-bottom: 8px;
+            color: #454357;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .fields input,
+        .fields select {
+            display: block;
+            width: 100%;
+            height: 46px;
+            padding: 0 13px;
+            border: 1px solid #dedde8;
+            border-radius: 9px;
+            outline: none;
+            background: #fff;
+            color: #29263d;
+            font-family: inherit;
+            font-size: 13px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .fields input::placeholder {
+            color: #a4a2b1;
+        }
+
+        .fields input:focus,
+        .fields select:focus {
+            border-color: #64266d;
+            box-shadow: 0 0 0 3px rgba(128, 86, 213, 0.12);
+        }
+
+        hr {
+            height: 1px;
+            margin: 27px 0;
+            border: 0;
+            background: #e6e4ed;
+        }
+
+        /* =========================================
+        BOTÃO DE CADASTRO
+        ========================================= */
+
+        form button {
+            width: 100%;
+            min-height: 52px;
+            margin-top: 30px;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 14px;
+            background: #64266d;
+            color: #fff;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.2s;
+            box-shadow: 0 5px 14px rgba(100, 38, 109, 0.20);
+        }
+
+        form button:hover {
+            background: #38123d;
+            transform: translateY(-1px);
+        }
+
+        form button:active {
+            transform: translateY(0);
+        }
+
+        /* =========================================
+        MENSAGEM E RODAPÉ
+        ========================================= */
+
+        .message {
+            display: none;
+            margin-top: 18px;
+            padding: 14px;
+            border: 1px solid #c9b8ee;
+            border-radius: 9px;
+            background: #f0eafd;
+            color: #57349a;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .note {
+            margin-top: 35px;
+            color: #9694a3;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        /* =========================================
+        RESPONSIVIDADE
+        ========================================= */
+
+@media (max-width: 900px) {
+    .page {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    .left {
+        height: auto;
+        min-height: 320px;
+    }
+
+    .hero {
+        padding: 45px 0 25px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .right {
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        padding: 45px 7%;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .right {
+        padding: 35px 20px;
+    }
+
+    .form h2 {
+        font-size: 25px;
+    }
+
+    .fields {
+        grid-template-columns: 1fr;
+    }
+
+    .fields .full {
+        grid-column: auto;
+    }
+}
+        /* =================================
+        ANIMAÇÃO DE ENTRADA - ORYON ERP
+        ================================= */
+
+        /* Entrada da página */
+        .page {
+            animation: oryonExpand 0.8s ease forwards;
+        }
+
+        /* Painel roxo */
+        .left {
+            animation: oryonSlideUp 1s ease both;
+        }
+        /* Conteúdo do painel roxo */
+        .hero .tag {
+            animation: oryonSlideUp 0.8s ease both 0.3s;
+        }
+
+        .hero h1 {
+            animation: oryonSlideUp 0.8s ease both 0.5s;
+        }
+
+        .hero p {
+            animation: oryonSlideUp 0.8s ease both 0.7s;
+        }
+
+        .footer {
+            animation: oryonSlideUp 0.8s ease both 0.9s;
+        }
+
+        /* Área branca */
+        .form {
+            animation: oryonSlideUp 0.9s ease both 0.4s;
+        }
+
+        /* Botão */
+        form button {
+            animation: oryonSlideUp 0.8s ease both 1s;
+        }
+
+        /* Animações */
+        @keyframes oryonExpand {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+@keyframes oryonSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+        /* Respeita quem prefere movimento reduzido */
+        @media (prefers-reduced-motion: reduce) {
+            .page,
+            .left,
+            .hero .tag,
+            .hero h1,
+            .hero p,
+            .footer,
+            .form,
+            form button {
+                animation: none;
+                opacity: 1;
+                transform: none;
+            }
+        }
+        @keyframes slideIn {
+        0% {
+            transform: translateX(500px) scale(.2);
+        }
+        100% {
+            transform: translateX(0px) scale(1);
+        }
+        }
+
+        @keyframes slideUp {
+        0% {
+            transform: translateY(300px);
+        }
+        100% {
+            transform: translateY(0px);
+        }
+        }
+
+        @keyframes expand {
+        0% {
+            transform: translateX(1400px);
+        }
+        100% {
+            transform: translateX(0px);
+        }
+        }
+        body {
+            background-color: #550032;
+                margin: 0;
+            overflow-X: hidden;
+        }
+    .left svg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        pointer-events: none;
+    }
+            /* Fundo roxo aparece depois de 1 segundo */
+        .left svg {
+            opacity: 0;
+            animation: aparecerFundo 2.5s ease 1s forwards;
+        }
+
+        /* Animação de aparição suave */
+        @keyframes aparecerFundo {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 0.35;
+            }
+        }
+
+        
+                    @keyframes rotate {
+                            0% {
+                            transform: rotate(0deg);
+                        }
+                        100% {
+                            transform: rotate(360deg);
+                        }
+                    }
+                    .out-top {
+                        animation: rotate 20s linear infinite;
+                        transform-origin: 13px 25px;
+                    }
+                    .in-top {
+                        animation: rotate 10s linear infinite;
+                        transform-origin: 13px 25px;
+                    }
+                    .out-bottom {
+                        animation: rotate 25s linear infinite;
+                        transform-origin: 84px 93px;
+                    }
+                    .in-bottom {
+                        animation: rotate 15s linear infinite;
+                        transform-origin: 84px 93px;
+                    }
+        
+        .links {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 18px;
+            font-family: sans-serif;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+        a img.icon {
+            display: inline-block;
+            height: 1em;
+            margin: 0 0 -0.1em 0.3em;
+        }
+

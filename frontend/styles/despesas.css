@@ -1,0 +1,271 @@
+
+/* ========================================
+   ORYON ERP - PÁGINA DE DESPESAS
+   ======================================== */
+
+.despesas {
+    --d-brand: #ffffff;
+    --d-brand-soft: #9969ec;
+    --d-surface: #7b45d6;
+    --d-background: #7b45d6;
+    --d-text: #ffffff;
+    --d-muted: #ffffff;
+    --d-border: #7b45d6;
+    --d-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+    color: var(--d-text);
+}
+
+/* Cabeçalho */
+.despesas-header {
+    margin-bottom: 25px;
+}
+
+.despesas-etiqueta {
+    color: var(--d-brand);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.despesas-header h1 {
+    font-size: 1.8rem;
+    margin: 7px 0;
+}
+
+.despesas-header p {
+    color: var(--d-muted);
+    font-size: 0.9rem;
+}
+
+/* Painéis */
+.despesas-painel {
+    background: var(--d-surface);
+    border: 1px solid var(--d-border);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: var(--d-shadow);
+    margin-bottom: 22px;
+    min-width: 0;
+}
+
+.despesas-painel-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.despesas-painel-titulo h2 {
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+.despesas-painel-titulo p {
+    color: var(--d-muted);
+    font-size: 0.82rem;
+}
+
+.despesas-painel-titulo > .material-symbols-rounded {
+    color: var(--d-brand);
+    font-size: 27px;
+}
+
+/* Formulário */
+.despesas-form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.despesas-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.despesas-campo label {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.despesas-campo input,
+.despesas-campo select {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #e7e2e9;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #29252d;
+    font-size: 0.88rem;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.despesas-campo input:focus,
+.despesas-campo select:focus {
+    border-color: #9969ec;
+    box-shadow: 0 0 0 3px rgba(153, 105, 236, 0.2);
+}
+
+.despesas-campo input::placeholder {
+    color: #99919f;
+}
+
+.despesas-form-acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+/* Botões */
+.despesas-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.despesas-btn-principal {
+    background: #ffffff;
+    color: #64266d;
+}
+
+.despesas-btn-principal:hover {
+    background: #f0e8fa;
+}
+
+.despesas-btn-secundario {
+    background: #9969ec;
+    color: #ffffff;
+}
+
+.despesas-btn-secundario:hover {
+    background: #8957df;
+}
+
+/* Tabela */
+.despesas-tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.despesas-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.despesas-tabela th,
+.despesas-tabela td {
+    padding: 14px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.despesas-tabela th {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.despesas-tabela td {
+    color: #ffffff;
+}
+
+.despesas-tabela tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.despesas-vazio {
+    text-align: center;
+    padding: 30px !important;
+    color: #ffffff;
+}
+
+/* Situação */
+.despesas-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.despesas-status.pago {
+    background: #34734a;
+    color: #ffffff;
+}
+
+.despesas-status.pendente {
+    background: #9969ec;
+    color: #ffffff;
+}
+
+/* Ações da tabela */
+.despesas-acoes {
+    display: flex;
+    gap: 7px;
+}
+
+.despesas-acao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 33px;
+    height: 33px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    color: #ffffff;
+    background: #9969ec;
+    transition: 0.2s ease;
+}
+
+.despesas-acao:hover {
+    filter: brightness(0.9);
+}
+
+.despesas-acao.excluir {
+    background: #b42335;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .despesas-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .despesas-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .despesas-painel {
+        padding: 18px;
+    }
+
+    .despesas-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .despesas-form-acoes {
+        flex-direction: column;
+    }
+
+    .despesas-btn {
+        width: 100%;
+    }
+}

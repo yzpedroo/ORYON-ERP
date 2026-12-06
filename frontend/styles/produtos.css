@@ -1,0 +1,321 @@
+
+/* ========================================
+   ORYON ERP - PÁGINA DE PRODUTOS
+   ======================================== */
+
+.produtos {
+    --p-brand: #ffffff;
+    --p-brand-soft: #9969ec;
+    --p-surface: #7b45d6;
+    --p-background: #7b45d6;
+    --p-text: #ffffff;
+    --p-muted: #ffffff;
+    --p-border: #7b45d6;
+    --p-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+    color: var(--p-text);
+}
+
+/* Cabeçalho */
+.produtos-header {
+    margin-bottom: 25px;
+}
+
+.produtos-etiqueta {
+    color: var(--p-brand);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.produtos-header h1 {
+    font-size: 1.8rem;
+    margin: 7px 0;
+}
+
+.produtos-header p {
+    color: var(--p-muted);
+    font-size: 0.9rem;
+}
+
+/* Painéis */
+.produtos-painel {
+    background: var(--p-surface);
+    border: 1px solid var(--p-border);
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: var(--p-shadow);
+    margin-bottom: 22px;
+    min-width: 0;
+}
+
+.produtos-painel-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.produtos-painel-titulo h2 {
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+.produtos-painel-titulo p {
+    color: var(--p-muted);
+    font-size: 0.82rem;
+}
+
+.produtos-painel-titulo > .material-symbols-rounded {
+    color: var(--p-brand);
+    font-size: 27px;
+}
+
+/* Formulário */
+.produtos-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.produtos-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.produtos-campo label {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.produtos-campo input,
+.produtos-campo textarea,
+.produtos-campo select {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #e7e2e9;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #29252d;
+    font-size: 0.88rem;
+    outline: none;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.produtos-campo textarea {
+    resize: vertical;
+}
+
+.produtos-campo input:focus,
+.produtos-campo textarea:focus,
+.produtos-campo select:focus {
+    border-color: #9969ec;
+    box-shadow: 0 0 0 3px rgba(153, 105, 236, 0.2);
+}
+
+.produtos-campo input::placeholder,
+.produtos-campo textarea::placeholder {
+    color: #99919f;
+}
+
+.produtos-campo.full-width {
+    grid-column: 1 / -1;
+}
+
+.produtos-status-campo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.produtos-status-campo input {
+    width: 16px;
+    height: 16px;
+    accent-color: #ffffff;
+}
+
+/* Ações do formulário */
+.produtos-form-acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+/* Botões */
+.produtos-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.produtos-btn-principal {
+    background: #ffffff;
+    color: #64266d;
+}
+
+.produtos-btn-principal:hover {
+    background: #f0e8fa;
+}
+
+.produtos-btn-secundario {
+    background: #9969ec;
+    color: #ffffff;
+}
+
+.produtos-btn-secundario:hover {
+    background: #8957df;
+}
+
+/* Tabela */
+.produtos-tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.produtos-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.produtos-tabela th,
+.produtos-tabela td {
+    padding: 14px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.produtos-tabela th {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.produtos-tabela td {
+    color: #ffffff;
+}
+
+.produtos-tabela tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.produtos-vazio {
+    text-align: center;
+    padding: 30px !important;
+    color: #ffffff;
+}
+
+/* Situação */
+.produtos-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.produtos-status.ativo {
+    background: #34734a;
+    color: #ffffff;
+}
+
+.produtos-status.inativo {
+    background: #9969ec;
+    color: #ffffff;
+}
+
+/* Ações da tabela */
+.produtos-acoes {
+    display: flex;
+    gap: 7px;
+}
+
+.produtos-acao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 33px;
+    height: 33px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    color: #ffffff;
+    background: #9969ec;
+    transition: 0.2s ease;
+}
+
+.produtos-acao:hover {
+    filter: brightness(0.9);
+}
+
+.produtos-acao.excluir {
+    background: #b42335;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .produtos-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .produtos-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .produtos-campo.full-width {
+        grid-column: auto;
+    }
+
+    .produtos-painel {
+        padding: 18px;
+    }
+
+    .produtos-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .produtos-form-acoes {
+        flex-direction: column;
+    }
+
+    .produtos-btn {
+        width: 100%;
+    }
+}
+/* Mensagens do módulo Produtos */
+.mensagem-produto {
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+}
+
+.mensagem-produto.sucesso {
+    background: #e5f8eb;
+    color: #176b35;
+}
+
+.mensagem-produto.erro {
+    background: #fdebea;
+    color: #a52a2a;
+}
+
+.produtos-acoes form {
+    margin: 0;
+}

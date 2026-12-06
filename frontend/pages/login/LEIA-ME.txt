@@ -1,0 +1,20 @@
+ORYON ERP — TELA DE LOGIN (ETAPA FRONTEND)
+
+Esta pasta contém uma tela de login feita com HTML, CSS e JavaScript puro.
+Ela valida o formato do e-mail e o preenchimento dos campos no navegador.
+Ainda não existe autenticação: a página não consulta usuários, não envia os
+dados para um servidor e não se conecta ao PostgreSQL.
+
+COMO ABRIR
+1. Abra a pasta oryon-login no Explorador de Arquivos.
+2. Dê dois cliques em index.html. Ele será aberto no navegador padrão.
+
+OU, PELO TERMINAL DO VS CODE
+1. Abra esta pasta no VS Code.
+2. Abra o arquivo index.html.
+3. Clique com o botão direito no editor e escolha "Open with Live Server"
+   (se a extensão Live Server já estiver instalada).
+
+Para experimentar: envie o formulário vazio para ver a validação. Com um
+e-mail válido e uma senha preenchida, a tela explica que a autenticação ainda
+será feita em uma próxima etapa.

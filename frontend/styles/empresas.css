@@ -1,0 +1,227 @@
+
+/* ========================================
+   GERAL
+======================================== */
+
+.outras-empresas {
+    --oe-brand: #ffffff;
+    --oe-brand-soft: #9969ec;
+    --oe-surface: #7b45d6;
+    --oe-background: #7b45d6;
+    --oe-text: #ffffff;
+    --oe-muted: #ffffff;
+    --oe-border: #7b45d6;
+    --oe-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+    width: 100%;
+    min-height: 100%;
+    padding: 28px;
+    color: var(--oe-text);
+    box-sizing: border-box;
+}
+
+.outras-empresas * {
+    box-sizing: border-box;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.outras-empresas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.outras-empresas-etiqueta {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: var(--oe-brand);
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0.85;
+}
+
+.outras-empresas-header h1 {
+    margin: 0;
+    color: var(--oe-brand);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.outras-empresas-header p {
+    margin: 8px 0 0;
+    color: var(--oe-muted);
+    font-size: 14px;
+}
+
+/* ========================================
+   PAINEL
+======================================== */
+
+.outras-empresas-painel {
+    width: 100%;
+    padding: 24px;
+    background: var(--oe-surface);
+    border: 1px solid var(--oe-border);
+    border-radius: 12px;
+    box-shadow: var(--oe-shadow);
+}
+
+.outras-empresas-painel-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.outras-empresas-painel-topo h2 {
+    margin: 0;
+    color: var(--oe-brand);
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.outras-empresas-painel-topo p {
+    margin: 6px 0 0;
+    color: var(--oe-muted);
+    font-size: 13px;
+}
+
+/* ========================================
+   BUSCA
+======================================== */
+
+.outras-empresas-busca {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 260px;
+    padding: 0 12px;
+    background: #ffffff;
+    border: 1px solid #e7e2e9;
+    border-radius: 8px;
+}
+
+.outras-empresas-busca span {
+    color: #77717d;
+    font-size: 20px;
+}
+
+.outras-empresas-busca input {
+    width: 100%;
+    height: 40px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #29252d;
+    font-size: 13px;
+}
+
+.outras-empresas-busca input::placeholder {
+    color: #99939e;
+}
+
+/* ========================================
+   TABELA
+======================================== */
+
+.outras-empresas-tabela-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.outras-empresas-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.outras-empresas-tabela thead {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.outras-empresas-tabela th {
+    padding: 14px 12px;
+    color: var(--oe-brand);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.outras-empresas-tabela td {
+    padding: 15px 12px;
+    color: var(--oe-text);
+    font-size: 13px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ========================================
+   ESTADO VAZIO
+======================================== */
+
+.outras-empresas-tabela .outras-empresas-vazio {
+    padding: 55px 20px;
+    text-align: center;
+    border-bottom: none;
+}
+
+.outras-empresas-vazio span {
+    display: block;
+    margin-bottom: 12px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 38px;
+}
+
+.outras-empresas-vazio strong {
+    display: block;
+    color: var(--oe-brand);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.outras-empresas-vazio p {
+    margin: 7px 0 0;
+    color: var(--oe-muted);
+    font-size: 13px;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 768px) {
+    .outras-empresas {
+        padding: 20px 15px;
+    }
+
+    .outras-empresas-painel {
+        padding: 18px;
+    }
+
+    .outras-empresas-painel-topo {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .outras-empresas-busca {
+        width: 100%;
+    }
+
+    .outras-empresas-header h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .outras-empresas {
+        padding: 15px 10px;
+    }
+
+    .outras-empresas-painel {
+        padding: 14px;
+    }
+}
